@@ -1,0 +1,7 @@
+.DS_Store
+*.pdf
+
+Project/Dataset/fraudTrain.csv
+Project/Dataset/fraudTrain.csv.zip
+Project/fraud_detection/fraudTrain_context.csv
+Project/fraud_detection/fraudTrain_ml.csv
